@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#fcfaf7] font-sans text-stone-900 antialiased;
+  }
+
+  * {
+    @apply border-stone-200;
+  }
+}
